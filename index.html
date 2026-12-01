@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planta da Empresa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Conheça nossa empresa</h1>
+    <p>Clique em um cômodo da planta para conhecer o espaço e os objetos disponíveis.</p>
+  </header>
+
+  <main class="conteudo">
+    <section class="planta-area" aria-label="Planta baixa interativa da empresa">
+      <div class="planta">
+        <img src="planta.png" alt="Planta baixa da empresa com recepção, banheiro, copa, escritório e sala de reuniões">
+
+        <!-- Áreas clicáveis posicionadas sobre a imagem original -->
+        <button class="comodo recepcao" type="button" data-comodo="recepcao"
+          aria-label="Ver informações da Recepção" title="Recepção"></button>
+        <button class="comodo banheiro" type="button" data-comodo="banheiro"
+          aria-label="Ver informações do Banheiro" title="Banheiro"></button>
+        <button class="comodo copa" type="button" data-comodo="copa"
+          aria-label="Ver informações da Copa" title="Copa"></button>
+        <button class="comodo escritorio" type="button" data-comodo="escritorio"
+          aria-label="Ver informações do Escritório" title="Escritório"></button>
+        <button class="comodo reunioes" type="button" data-comodo="reunioes"
+          aria-label="Ver informações da Sala de Reuniões" title="Sala de reuniões"></button>
+      </div>
+      <p class="dica">Dica: clique em qualquer uma das cinco áreas coloridas da planta.</p>
+    </section>
+
+    <aside class="painel" aria-live="polite">
+      <span class="etiqueta">INFORMAÇÕES DO AMBIENTE</span>
+      <h2 id="titulo-comodo">Selecione um cômodo</h2>
+      <p id="descricao">As informações do ambiente escolhido aparecerão aqui.</p>
+      <h3>Objetos presentes</h3>
+      <ul id="objetos">
+        <li>Escolha um cômodo na planta para visualizar os objetos.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Planta baixa interativa • Organização dos espaços da empresa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
